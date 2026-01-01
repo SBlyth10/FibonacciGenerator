@@ -6,19 +6,23 @@ namespace FibonacciGenerator
 {
     public class FibanacciGenerator
     {
-        public void Generate()
+        public List<long> Generate()
         {
+            var output = new List<long>();
+
             var a = 0;
             var b = 1;
-            Console.WriteLine(a);
-            Console.WriteLine(b);
+            output.Add(a);
+            output.Add(b);
             for (var i = 0; i < 10; i++)
             {
                 var c = a + b;
-                Console.WriteLine(c);
+                output.Add(c);
                 a = b;
                 b = c;
             }
+
+            return output;
         }
     }
 }

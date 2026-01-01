@@ -5,7 +5,12 @@
         static void Main(string[] args)
         {
             FibanacciGenerator generator = new FibanacciGenerator();
-            generator.Generate();
+            var results = generator.Generate();
+
+            foreach (var result in results)
+            {
+                Console.WriteLine(result);
+            }
         }
     }
 }
